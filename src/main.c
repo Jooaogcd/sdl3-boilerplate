@@ -1,9 +1,6 @@
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>
-
-#define WINDOW_TITLE "SDL3 Window"
-#define WINDOW_WIDTH 640
-#define WINDOW_HEIGHT 480
+#include "config.h"
 
 int main(int argc, char * argv[]) {
     SDL_Window *window;
@@ -34,11 +31,7 @@ int main(int argc, char * argv[]) {
             }
         }
 
-
-
-
     }
-
     
     SDL_DestroyWindow(window);
 
