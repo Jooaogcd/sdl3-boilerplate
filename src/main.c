@@ -5,8 +5,7 @@
 #define WINDOW_WIDTH 640
 #define WINDOW_HEIGHT 480
 
-int main(int argc, char * argv[])
-{
+int main(int argc, char * argv[]) {
     SDL_Window *window;
     bool done = false;
 
